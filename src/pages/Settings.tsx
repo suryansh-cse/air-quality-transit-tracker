@@ -42,7 +42,7 @@ export function Settings() {
     const perm = await Notification.requestPermission();
     setNotifStatus(perm);
     if (perm === 'granted') {
-      new Notification('AirPulse Transit Alerts Enabled', {
+      new Notification('AirPulse Alerts Enabled', {
         body: `You will be notified when AQI reaches ${String(aqiAlertThreshold)} or higher.`,
       });
     }

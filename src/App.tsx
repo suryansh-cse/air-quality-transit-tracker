@@ -51,7 +51,7 @@ function AppShell() {
             <div>
               <div className="flex items-center gap-2">
                 <h1 className="text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100">
-                  AirPulse Transit
+                  AirPulse
                 </h1>
                 <span className="hidden items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-semibold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 sm:inline-flex">
                   <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-500" />
@@ -116,7 +116,7 @@ function AppShell() {
       <footer className="border-t border-slate-200/80 bg-white/80 py-4 text-xs text-slate-500 backdrop-blur-sm dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-400">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 sm:px-6">
           <p>
-            <span className="font-semibold text-slate-700 dark:text-slate-200">AirPulse Transit</span> • Built by Sumit Mishra &amp; Anfas Jamal • Data: Open-Meteo, OpenAQ, OpenStreetMap &amp; Transitland
+            <span className="font-semibold text-slate-700 dark:text-slate-200">AirPulse</span> • Built by Sumit Mishra &amp; Anfas Jamal • Data: Open-Meteo, OpenAQ, OpenStreetMap &amp; Transitland
           </p>
           <button
             type="button"
@@ -139,7 +139,7 @@ function AppShell() {
           <div className="w-full max-w-lg rounded-2xl border border-slate-200 bg-white p-5 shadow-xl dark:border-slate-700 dark:bg-slate-900">
             <div className="flex items-center justify-between">
               <h2 id="methodology-title" className="text-base font-bold text-slate-900 dark:text-slate-100">
-                How AirPulse Transit Works
+                How AirPulse Works
               </h2>
               <button
                 type="button"

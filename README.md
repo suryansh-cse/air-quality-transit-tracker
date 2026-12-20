@@ -1,4 +1,4 @@
-# AirPulse Transit — Air Quality & Nearby Transit Tracker
+# AirPulse — Air Quality & Nearby Transit Tracker
 
 A client-focused React + TypeScript web application for monitoring real-time air quality (US/EU AQI, PM2.5, PM10, CO, NO2, O3) alongside nearby public transit stops and live/scheduled ETAs.
 
