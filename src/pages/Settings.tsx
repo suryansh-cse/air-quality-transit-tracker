@@ -13,7 +13,6 @@ export function Settings() {
   const [transitRadiusMeters, setTransitRadiusMeters] = useState(state.settings.transitRadiusMeters);
   const [transitlandApiKey, setTransitlandApiKey] = useState(state.settings.transitlandApiKey);
   const [openaqApiKey, setOpenaqApiKey] = useState(state.settings.openaqApiKey);
-  const [enableOfflineSw, setEnableOfflineSw] = useState(state.settings.enableOfflineSw);
   const [statusMessage, setStatusMessage] = useState<string | null>(null);
   const [notifStatus, setNotifStatus] = useState<string>(
     'Notification' in window ? Notification.permission : 'unsupported',
@@ -29,7 +28,6 @@ export function Settings() {
       transitRadiusMeters,
       transitlandApiKey,
       openaqApiKey,
-      enableOfflineSw,
     });
     setStatusMessage('Settings saved to LocalStorage.');
   }
@@ -74,7 +72,7 @@ export function Settings() {
             <select
               id="aqi-standard"
               value={aqiStandard}
-              onChange={(e) => setAqiStandard(e.target.value as AqiStandard)}
+              onChange={(e) => { setAqiStandard(e.target.value as AqiStandard); }}
               className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
             >
               <option value="us">US EPA AQI (0–500)</option>
@@ -89,7 +87,7 @@ export function Settings() {
             <select
               id="distance-unit"
               value={distanceUnit}
-              onChange={(e) => setDistanceUnit(e.target.value as DistanceUnit)}
+              onChange={(e) => { setDistanceUnit(e.target.value as DistanceUnit); }}
               className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
             >
               <option value="metric">Metric (m / km)</option>
@@ -109,7 +107,7 @@ export function Settings() {
               min={0}
               max={500}
               value={aqiAlertThreshold}
-              onChange={(e) => setAqiAlertThreshold(Number(e.target.value))}
+              onChange={(e) => { setAqiAlertThreshold(Number(e.target.value)); }}
               className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
             />
           </div>
@@ -124,7 +122,7 @@ export function Settings() {
               min={0}
               max={60}
               value={autoRefreshMinutes}
-              onChange={(e) => setAutoRefreshMinutes(Number(e.target.value))}
+              onChange={(e) => { setAutoRefreshMinutes(Number(e.target.value)); }}
               className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
             />
           </div>
@@ -140,7 +138,7 @@ export function Settings() {
               max={3000}
               step={100}
               value={transitRadiusMeters}
-              onChange={(e) => setTransitRadiusMeters(Number(e.target.value))}
+              onChange={(e) => { setTransitRadiusMeters(Number(e.target.value)); }}
               className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
             />
           </div>
@@ -169,7 +167,7 @@ export function Settings() {
             id="transitland-key"
             type="password"
             value={transitlandApiKey}
-            onChange={(e) => setTransitlandApiKey(e.target.value)}
+            onChange={(e) => { setTransitlandApiKey(e.target.value); }}
             placeholder="Leave blank to use keyless OpenStreetMap Overpass stop discovery"
             className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
           />
@@ -183,21 +181,11 @@ export function Settings() {
             id="openaq-key"
             type="password"
             value={openaqApiKey}
-            onChange={(e) => setOpenaqApiKey(e.target.value)}
+            onChange={(e) => { setOpenaqApiKey(e.target.value); }}
             placeholder="Leave blank to use keyless Open-Meteo Air Quality"
             className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
           />
         </div>
-
-        <label className="flex items-center gap-2.5 text-sm text-slate-800 dark:text-slate-200">
-          <input
-            type="checkbox"
-            checked={enableOfflineSw}
-            onChange={(e) => setEnableOfflineSw(e.target.checked)}
-            className="h-4 w-4 rounded border-slate-300"
-          />
-          Enable offline Service Worker caching (reload to apply)
-        </label>
 
         <div className="flex flex-wrap items-center gap-3 pt-2">
           <button
