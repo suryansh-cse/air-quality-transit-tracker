@@ -28,7 +28,7 @@ function AppShell() {
       }
     }
     window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
+    return () => { window.removeEventListener('keydown', handleKeyDown); };
   }, [isDark, updateSettings]);
 
   return (
@@ -95,7 +95,7 @@ function AppShell() {
 
             <button
               type="button"
-              onClick={() => updateSettings({ darkMode: !isDark })}
+              onClick={() => { updateSettings({ darkMode: !isDark }); }}
               aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
               aria-pressed={isDark}
               className="rounded-xl border border-slate-200 bg-white p-2 text-slate-700 shadow-sm transition hover:scale-105 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-amber-300 dark:hover:bg-slate-700"
@@ -120,7 +120,7 @@ function AppShell() {
           </p>
           <button
             type="button"
-            onClick={() => setShowMethodModal(true)}
+            onClick={() => { setShowMethodModal(true); }}
             className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1 font-medium text-slate-700 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
           >
             <BookOpen className="h-3.5 w-3.5 text-sky-600 dark:text-sky-400" aria-hidden="true" />
@@ -143,7 +143,7 @@ function AppShell() {
               </h2>
               <button
                 type="button"
-                onClick={() => setShowMethodModal(false)}
+                onClick={() => { setShowMethodModal(false); }}
                 aria-label="Close methodology dialog"
                 className="rounded-lg p-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"
               >

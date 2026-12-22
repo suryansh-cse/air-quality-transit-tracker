@@ -31,8 +31,8 @@ export function CityCompare() {
   useEffect(() => {
     const locA = options.find((c) => c.id === cityAId);
     const locB = options.find((c) => c.id === cityBId);
-    if (locA) void fetchAirQuality(locA).then(setDataA).catch(() => setDataA(null));
-    if (locB) void fetchAirQuality(locB).then(setDataB).catch(() => setDataB(null));
+    if (locA) void fetchAirQuality(locA).then(setDataA).catch(() => { setDataA(null); });
+    if (locB) void fetchAirQuality(locB).then(setDataB).catch(() => { setDataB(null); });
   }, [cityAId, cityBId]);
 
   const nameA = options.find((c) => c.id === cityAId)?.name ?? 'City A';
@@ -67,7 +67,7 @@ export function CityCompare() {
           City A
           <select
             value={cityAId}
-            onChange={(e) => setCityAId(e.target.value)}
+            onChange={(e) => { setCityAId(e.target.value); }}
             className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm text-slate-900 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
           >
             {options.map((c) => (
@@ -80,7 +80,7 @@ export function CityCompare() {
           City B
           <select
             value={cityBId}
-            onChange={(e) => setCityBId(e.target.value)}
+            onChange={(e) => { setCityBId(e.target.value); }}
             className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm text-slate-900 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
           >
             {options.map((c) => (

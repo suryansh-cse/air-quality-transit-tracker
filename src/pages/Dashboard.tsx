@@ -44,7 +44,7 @@ export function Dashboard() {
               type="button"
               role="tab"
               aria-selected={active}
-              onClick={() => setActiveTab(tab.id)}
+              onClick={() => { setActiveTab(tab.id); }}
               className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold transition active:scale-95 sm:text-sm ${
                 active
                   ? 'bg-sky-600 text-white shadow-sm'

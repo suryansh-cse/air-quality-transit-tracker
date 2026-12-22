@@ -47,7 +47,7 @@ export function AirQualityPanel() {
     const timer = window.setInterval(() => {
       setSecondsLeft((prev) => (prev > 1 ? prev - 1 : settings.autoRefreshMinutes * 60));
     }, 1000);
-    return () => window.clearInterval(timer);
+    return () => { window.clearInterval(timer); };
   }, [settings.autoRefreshMinutes]);
 
   const activeAqi =
@@ -96,7 +96,7 @@ export function AirQualityPanel() {
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
-            onClick={() => window.print()}
+            onClick={() => { window.print(); }}
             aria-label="Print or save report as PDF"
             className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700 transition hover:bg-slate-50 active:scale-95 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200"
           >
@@ -106,13 +106,12 @@ export function AirQualityPanel() {
 
           <button
             type="button"
-            onClick={() =>
-              downloadSiteReportCsv({
+            onClick={() => { downloadSiteReportCsv({
                 location: activeLocation,
                 airQuality,
                 weather,
                 transit,
-              })
+              }); }
             }
             aria-label="Export current report as CSV"
             className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700 transition hover:bg-slate-50 active:scale-95 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200"
@@ -202,7 +201,7 @@ export function AirQualityPanel() {
                 <button
                   key={item.label}
                   type="button"
-                  onClick={() => setSelectedPollutant(isOpen ? null : item.label)}
+                  onClick={() => { setSelectedPollutant(isOpen ? null : item.label); }}
                   aria-expanded={isOpen}
                   className={`rounded-xl border p-3 text-left transition hover:-translate-y-0.5 hover:shadow-sm active:scale-95 ${
                     isOpen

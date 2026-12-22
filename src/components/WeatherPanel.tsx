@@ -167,9 +167,9 @@ export function WeatherPanel() {
                       {day.conditionLabel}
                     </p>
                     <p className="mt-0.5 font-medium text-slate-900 dark:text-slate-100">
-                      {day.tempMaxC !== null ? `${Math.round(day.tempMaxC)}°` : '—'} /{' '}
+                      {day.tempMaxC !== null ? `${String(Math.round(day.tempMaxC))}°` : '—'} /{' '}
                       <span className="text-slate-500 dark:text-slate-400">
-                        {day.tempMinC !== null ? `${Math.round(day.tempMinC)}°` : '—'}
+                        {day.tempMinC !== null ? `${String(Math.round(day.tempMinC))}°` : '—'}
                       </span>
                     </p>
                   </div>
