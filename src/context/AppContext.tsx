@@ -67,10 +67,22 @@ const DEFAULT_LOCATION: LocationPoint = {
 function getLocationFromUrl(): LocationPoint | null {
   try {
     const params = new URLSearchParams(window.location.search);
-    const city = params.get('city');
-    const lat = Number(params.get('lat'));
-    const lon = Number(params.get('lon'));
-    if (city && Number.isFinite(lat) && Number.isFinite(lon) && lat !== 0 && lon !== 0) {
+    const city = params.get('city')?.trim().slice(0, 80);
+    const latParam = params.get('lat');
+    const lonParam = params.get('lon');
+    const lat = Number(latParam);
+    const lon = Number(lonParam);
+    if (
+      city &&
+      latParam?.trim() &&
+      lonParam?.trim() &&
+      Number.isFinite(lat) &&
+      Number.isFinite(lon) &&
+      lat >= -90 &&
+      lat <= 90 &&
+      lon >= -180 &&
+      lon <= 180
+    ) {
       return {
         id: `${lat.toFixed(4)},${lon.toFixed(4)}`,
         name: city,
@@ -223,7 +235,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
         });
 
       const weatherPromise = fetchWeather(location, { forceRefresh })
-        .then((data) => dispatch({ type: 'WEATHER_SUCCESS', payload: data }))
+        .then((data) => { dispatch({ type: 'WEATHER_SUCCESS', payload: data }); })
         .catch((err: unknown) => {
           const message =
             err instanceof Error ? err.message : 'Unable to load weather data.';
@@ -235,7 +247,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
         transitlandApiKey: state.settings.transitlandApiKey,
         forceRefresh,
       })
-        .then((data) => dispatch({ type: 'TRANSIT_SUCCESS', payload: data }))
+        .then((data) => { dispatch({ type: 'TRANSIT_SUCCESS', payload: data }); })
         .catch((err: unknown) => {
           const message =
             err instanceof Error ? err.message : 'Unable to load nearby transit stops.';
@@ -263,7 +275,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     const timer = window.setInterval(() => {
       void loadDataForLocation(state.activeLocation, true);
     }, intervalMs);
-    return () => window.clearInterval(timer);
+    return () => { window.clearInterval(timer); };
   }, [state.activeLocation, state.settings.autoRefreshMinutes, loadDataForLocation]);
 
   const selectLocation = useCallback((location: LocationPoint) => {
