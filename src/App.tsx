@@ -4,6 +4,7 @@ import { Activity, BookOpen, Moon, Settings as SettingsIcon, Sparkles, Sun, X } 
 import { AppProvider, useAppContext } from './context/AppContext';
 import { Dashboard } from './pages/Dashboard';
 import { Settings } from './pages/Settings';
+import { AirPulseAssistant } from './components/AirPulseAssistant';
 
 function AppShell() {
   const { state, updateSettings } = useAppContext();
@@ -112,6 +113,8 @@ function AppShell() {
           <Route path="/settings" element={<Settings />} />
         </Routes>
       </main>
+
+      <AirPulseAssistant />
 
       <footer className="border-t border-slate-200/80 bg-white/80 py-4 text-xs text-slate-500 backdrop-blur-sm dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-400">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 sm:px-6">

@@ -13,6 +13,11 @@
     Cross-Origin-Opener-Policy = "same-origin"
 
 [[redirects]]
+  from = "/api/assistant"
+  to = "/.netlify/functions/assistant"
+  status = 200
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
