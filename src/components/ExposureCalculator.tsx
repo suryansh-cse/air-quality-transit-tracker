@@ -47,7 +47,7 @@ export function ExposureCalculator() {
         <div className="grid grid-cols-2 gap-1.5 rounded-xl bg-slate-100 p-1 dark:bg-slate-900">
           <button
             type="button"
-            onClick={() => setRoutePref('fastest')}
+            onClick={() => { setRoutePref('fastest'); }}
             className={`rounded-lg py-1.5 text-xs font-semibold transition ${
               routePref === 'fastest'
                 ? 'bg-white text-slate-900 shadow-sm dark:bg-slate-700 dark:text-white'
@@ -58,7 +58,7 @@ export function ExposureCalculator() {
           </button>
           <button
             type="button"
-            onClick={() => setRoutePref('low-exposure')}
+            onClick={() => { setRoutePref('low-exposure'); }}
             className={`rounded-lg py-1.5 text-xs font-semibold transition ${
               routePref === 'low-exposure'
                 ? 'bg-emerald-600 text-white shadow-sm'
@@ -81,7 +81,7 @@ export function ExposureCalculator() {
             max={90}
             step={5}
             value={minutes}
-            onChange={(e) => setMinutes(Number(e.target.value))}
+            onChange={(e) => { setMinutes(Number(e.target.value)); }}
             className="mt-1 w-full accent-sky-600"
           />
         </div>
@@ -93,7 +93,7 @@ export function ExposureCalculator() {
               <button
                 key={key}
                 type="button"
-                onClick={() => setMode(key)}
+                onClick={() => { setMode(key); }}
                 className={`rounded-xl px-2.5 py-1.5 text-xs font-medium transition active:scale-95 ${
                   active
                     ? 'bg-sky-600 text-white shadow-sm'

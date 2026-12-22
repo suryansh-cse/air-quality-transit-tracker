@@ -55,7 +55,7 @@ export function AirQualityTrend() {
           return (
             <div
               key={point.time}
-              title={`${hourLabel} — US AQI: ${point.usAqi ?? 'N/A'}, PM2.5: ${point.pm25 ?? 'N/A'} µg/m³`}
+              title={`${hourLabel} — US AQI: ${String(point.usAqi ?? 'N/A')}, PM2.5: ${String(point.pm25 ?? 'N/A')} µg/m³`}
               className="group flex h-full flex-1 flex-col items-center justify-end"
             >
               <div

@@ -1,30 +1,12 @@
 import type { LocationPoint } from '../types';
+import { z } from 'zod';
 import { readCache, writeCache } from '../utils/storage';
-import { fetchJson } from './client';
+import { fetchJson, parseApiResponse } from './client';
 
 const GEO_TTL_MS = 24 * 60 * 60 * 1000; // 24 hours
 
-interface OpenMeteoGeocodingResponse {
-  results?: Array<{
-    id: number;
-    name: string;
-    latitude: number;
-    longitude: number;
-    country?: string;
-    admin1?: string;
-  }>;
-}
-
-interface NominatimReverseResponse {
-  display_name?: string;
-  address?: {
-    city?: string;
-    town?: string;
-    village?: string;
-    state?: string;
-    country?: string;
-  };
-}
+const geocodingSchema = z.object({ results: z.array(z.object({ id: z.number(), name: z.string(), latitude: z.number(), longitude: z.number(), country: z.string().optional(), admin1: z.string().optional() })).optional() });
+const nominatimSchema = z.object({ display_name: z.string().optional(), address: z.object({ city: z.string().optional(), town: z.string().optional(), village: z.string().optional(), state: z.string().optional(), country: z.string().optional() }).optional() });
 
 export async function searchLocations(query: string): Promise<LocationPoint[]> {
   const trimmed = query.trim();
@@ -41,9 +23,9 @@ export async function searchLocations(query: string): Promise<LocationPoint[]> {
     format: 'json',
   });
 
-  const data = await fetchJson<OpenMeteoGeocodingResponse>(
+  const data = parseApiResponse(await fetchJson<unknown>(
     `https://geocoding-api.open-meteo.com/v1/search?${params.toString()}`,
-  );
+  ), geocodingSchema, 'Received invalid location data from the server.');
 
   const results: LocationPoint[] = (data.results ?? []).map((item) => ({
     id: `${item.latitude.toFixed(4)},${item.longitude.toFixed(4)}`,
@@ -77,10 +59,10 @@ export async function reverseGeocode(
       lon: longitude.toFixed(5),
       format: 'jsonv2',
     });
-    const data = await fetchJson<NominatimReverseResponse>(
+    const data = parseApiResponse(await fetchJson<unknown>(
       `https://nominatim.openstreetmap.org/reverse?${params.toString()}`,
       { timeoutMs: 5000 },
-    );
+    ), nominatimSchema, 'Received invalid address data from the server.');
     const cityName =
       data.address?.city ??
       data.address?.town ??

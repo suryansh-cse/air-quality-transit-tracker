@@ -1,4 +1,5 @@
 import type { ApiError } from '../types';
+import { z } from 'zod';
 
 export class RequestError extends Error {
   public readonly apiError: ApiError;
@@ -10,13 +11,21 @@ export class RequestError extends Error {
   }
 }
 
+export function parseApiResponse<T>(json: unknown, schema: z.ZodType<T>, message: string): T {
+  const parsed = schema.safeParse(json);
+  if (!parsed.success) {
+    throw new RequestError({ code: 'PARSE_ERROR', message });
+  }
+  return parsed.data;
+}
+
 export async function fetchJson<T>(
   url: string,
   options: RequestInit & { timeoutMs?: number } = {},
 ): Promise<T> {
   const { timeoutMs = 10000, ...init } = options;
   const controller = new AbortController();
-  const timer = window.setTimeout(() => controller.abort(), timeoutMs);
+  const timer = window.setTimeout(() => { controller.abort(); }, timeoutMs);
 
   try {
     const response = await fetch(url, {

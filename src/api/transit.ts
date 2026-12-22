@@ -6,53 +6,26 @@ import type {
   TransitMode,
   TransitStop,
 } from '../types';
+import { z } from 'zod';
 import { readCache, writeCache } from '../utils/storage';
-import { fetchJson } from './client';
+import { fetchJson, parseApiResponse } from './client';
 
 const TRANSIT_TTL_MS = 60 * 1000;
 
-interface TransitlandStopsResponse {
-  stops: Array<{
-    onestop_id: string;
-    stop_name: string;
-    geometry: { coordinates: [number, number] };
-    route_stops?: Array<{
-      route: {
-        route_short_name: string;
-        route_long_name: string;
-        route_type: number;
-      };
-    }>;
-  }>;
-}
-
-interface TransitlandDeparturesResponse {
-  stops: Array<{
-    onestop_id: string;
-    departures: Array<{
-      arrival?: { scheduled?: string; estimated?: string; delay?: number };
-      departure?: { scheduled?: string; estimated?: string; delay?: number };
-      trip?: {
-        trip_headsign?: string;
-        route?: {
-          route_short_name?: string;
-          route_long_name?: string;
-          route_type?: number;
-        };
-      };
-    }>;
-  }>;
-}
-
-interface OverpassResponse {
-  elements: Array<{
-    id: number;
-    lat?: number;
-    lon?: number;
-    center?: { lat: number; lon: number };
-    tags?: Record<string, string>;
-  }>;
-}
+const gtfsTimeSchema = z.object({ scheduled: z.string().optional(), estimated: z.string().optional(), delay: z.number().optional() }).optional();
+const transitlandStopsSchema = z.object({ stops: z.array(z.object({
+  onestop_id: z.string(), stop_name: z.string(), geometry: z.object({ coordinates: z.tuple([z.number(), z.number()]) }),
+  route_stops: z.array(z.object({ route: z.object({ route_type: z.number() }) })).optional(),
+})) });
+const transitlandDeparturesSchema = z.object({ stops: z.array(z.object({ departures: z.array(z.object({
+  arrival: gtfsTimeSchema, departure: gtfsTimeSchema,
+  trip: z.object({ trip_headsign: z.string().optional(), route: z.object({ route_short_name: z.string().optional(), route_long_name: z.string().optional(), route_type: z.number().optional() }).optional() }).optional(),
+})).optional() })) });
+const overpassSchema = z.object({ elements: z.array(z.object({
+  id: z.number(), lat: z.number().optional(), lon: z.number().optional(),
+  center: z.object({ lat: z.number(), lon: z.number() }).optional(), tags: z.record(z.string(), z.string()).optional(),
+})) });
+type OverpassResponse = z.infer<typeof overpassSchema>;
 
 function haversineMeters(lat1: number, lon1: number, lat2: number, lon2: number): number {
   const toRad = (deg: number) => (deg * Math.PI) / 180;
@@ -145,10 +118,10 @@ async function fetchFromTransitland(
     limit: '8',
   });
 
-  const stopsRes = await fetchJson<TransitlandStopsResponse>(
+  const stopsRes = parseApiResponse(await fetchJson<unknown>(
     `https://transit.land/api/v2/rest/stops?${stopParams.toString()}`,
     { headers },
-  );
+  ), transitlandStopsSchema, 'Received invalid Transitland stops data from the server.');
 
   const stops: TransitStop[] = await Promise.all(
     stopsRes.stops.map(async (stop) => {
@@ -156,10 +129,10 @@ async function fetchFromTransitland(
       let departures: TransitDeparture[] = [];
 
       try {
-        const depRes = await fetchJson<TransitlandDeparturesResponse>(
+        const depRes = parseApiResponse(await fetchJson<unknown>(
           `https://transit.land/api/v2/rest/stops/${encodeURIComponent(stop.onestop_id)}/departures?next=3600`,
           { headers },
-        );
+        ), transitlandDeparturesSchema, 'Received invalid Transitland departure data from the server.');
         const rawDeps = depRes.stops[0]?.departures ?? [];
         departures = rawDeps.slice(0, 6).map((d, idx) => {
           const scheduled = d.departure?.scheduled ?? d.arrival?.scheduled ?? '';
@@ -230,12 +203,12 @@ async function fetchFromOverpass(
   let res: OverpassResponse | null = null;
   for (const endpoint of endpoints) {
     try {
-      res = await fetchJson<OverpassResponse>(endpoint, {
+      res = parseApiResponse(await fetchJson<unknown>(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
         body: `data=${encodeURIComponent(query)}`,
         timeoutMs: 10000,
-      });
+      }), overpassSchema, 'Received invalid OpenStreetMap transit data from the server.');
       if (res.elements.length > 0) break;
     } catch {
       // Try next Overpass mirror
@@ -345,33 +318,33 @@ function buildEstimatedFallback(location: LocationPoint): TransitFeedResult {
     status: DepartureStatus;
   }> = [
     {
-      name: `${name} Bus Stand`,
+      name: 'Bus stop (estimated)',
       dLat: 0.0028,
       dLon: 0.0021,
       mode: 'bus',
       route: 'BUS',
-      headsign: `${name} City Loop`,
-      eta: 5,
+      headsign: 'Estimated bus service',
+      eta: -1,
       status: 'scheduled',
     },
     {
-      name: `${name} Highway / Chowk Stop`,
+      name: 'Bus stop (estimated)',
       dLat: -0.0022,
       dLon: 0.0031,
       mode: 'bus',
       route: 'EXP',
-      headsign: `${areaLabel} Intercity Route`,
-      eta: 10,
+      headsign: 'Estimated bus service',
+      eta: -1,
       status: 'scheduled',
     },
     {
-      name: `${name} Railway Station`,
+      name: 'Rail stop (estimated)',
       dLat: 0.0039,
       dLon: -0.0026,
       mode: 'rail',
       route: 'RAIL',
-      headsign: `${name} Regional Rail`,
-      eta: 14,
+      headsign: 'Estimated rail service',
+      eta: -1,
       status: 'scheduled',
     },
   ];
@@ -401,14 +374,14 @@ function buildEstimatedFallback(location: LocationPoint): TransitFeedResult {
           isRealtime: false,
         },
       ],
-      source: 'overpass',
+      source: 'estimated',
     };
   });
 
   return {
     stops: stops.sort((a, b) => a.distanceMeters - b.distanceMeters),
     fetchedAt: new Date().toISOString(),
-    provider: 'overpass',
+    provider: 'estimated',
     fromCache: false,
   };
 }

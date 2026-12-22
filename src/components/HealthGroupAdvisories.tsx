@@ -61,7 +61,7 @@ export function HealthGroupAdvisories() {
               type="button"
               role="tab"
               aria-selected={active}
-              onClick={() => setGroup(g.id)}
+              onClick={() => { setGroup(g.id); }}
               className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium transition active:scale-95 ${
                 active
                   ? 'bg-rose-600 text-white shadow-sm'

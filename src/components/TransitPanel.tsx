@@ -95,7 +95,7 @@ export function TransitPanel() {
           {selectedStopId && (
             <button
               type="button"
-              onClick={() => selectStop(null)}
+              onClick={() => { selectStop(null); }}
               className="inline-flex items-center gap-1 rounded-full bg-sky-100 px-2 py-0.5 text-[11px] font-medium text-sky-800 hover:bg-sky-200 dark:bg-sky-950 dark:text-sky-200"
             >
               <LocateFixed className="h-3 w-3" aria-hidden="true" />
@@ -113,7 +113,7 @@ export function TransitPanel() {
             <input
               type="search"
               value={stopQuery}
-              onChange={(e) => setStopQuery(e.target.value)}
+              onChange={(e) => { setStopQuery(e.target.value); }}
               placeholder="Filter stops or routes..."
               aria-label="Filter nearby stops or routes"
               className="w-40 rounded-xl border border-slate-200 bg-slate-50 py-1.5 pl-8 pr-2.5 text-xs text-slate-800 focus:bg-white dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
@@ -123,7 +123,7 @@ export function TransitPanel() {
           <select
             aria-label="Sort transit stops"
             value={sortBy}
-            onChange={(e) => setSortBy(e.target.value as SortMode)}
+            onChange={(e) => { setSortBy(e.target.value as SortMode); }}
             className="rounded-xl border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs font-medium text-slate-700 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200"
           >
             <option value="distance">Nearest first</option>
@@ -142,7 +142,7 @@ export function TransitPanel() {
                 type="button"
                 role="tab"
                 aria-selected={active}
-                onClick={() => setModeFilter(tab.id)}
+                onClick={() => { setModeFilter(tab.id); }}
                 className={`rounded-full px-3 py-1 text-xs font-medium transition active:scale-95 ${
                   active
                     ? 'bg-sky-600 text-white shadow-sm'
@@ -175,6 +175,12 @@ export function TransitPanel() {
         </div>
       )}
 
+      {transit?.provider === 'estimated' && (
+        <p className="mt-3 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900" role="status">
+          Estimated stops — not live data. No real transit stops were found nearby.
+        </p>
+      )}
+
       {transitLoading && !transit ? (
         <div className="mt-4 space-y-3 animate-pulse" aria-busy="true">
           <div className="h-20 rounded-xl bg-slate-100 dark:bg-slate-700" />
@@ -192,7 +198,7 @@ export function TransitPanel() {
               <li
                 key={stop.id}
                 id={`stop-${stop.id}`}
-                onClick={() => selectStop(stop.id)}
+                onClick={() => { selectStop(stop.id); }}
                 className={`cursor-pointer rounded-xl border p-3.5 transition hover:-translate-y-0.5 hover:shadow-sm ${
                   isSelected
                     ? 'border-sky-500 bg-sky-50/70 ring-2 ring-sky-200 dark:border-sky-400 dark:bg-sky-950/40 dark:ring-sky-900'

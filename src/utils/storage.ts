@@ -23,10 +23,10 @@ export const DEFAULT_SETTINGS: AppSettings = {
   transitRadiusMeters: 800,
   transitlandApiKey: '',
   openaqApiKey: '',
-  enableOfflineSw: false,
   darkMode: false,
 };
 
+// eslint-disable-next-line @typescript-eslint/no-unnecessary-type-parameters -- callers choose the cache payload type by key.
 export function readCache<T>(key: string): T | null {
   try {
     const raw = window.localStorage.getItem(`${STORAGE_KEYS.CACHE_PREFIX}${key}`);
@@ -42,6 +42,7 @@ export function readCache<T>(key: string): T | null {
   }
 }
 
+// eslint-disable-next-line @typescript-eslint/no-unnecessary-type-parameters -- cache payloads are intentionally generic.
 export function writeCache<T>(key: string, data: T, ttlMs: number): void {
   const envelope: CacheEnvelope<T> = {
     data,
@@ -75,7 +76,7 @@ export function clearAllCache(): void {
         keysToRemove.push(k);
       }
     }
-    keysToRemove.forEach((k) => window.localStorage.removeItem(k));
+    keysToRemove.forEach((k) => { window.localStorage.removeItem(k); });
   } catch {
     // Ignore
   }
@@ -113,6 +114,7 @@ function readJson<T>(key: string, fallback: T): T {
   }
 }
 
+// eslint-disable-next-line @typescript-eslint/no-unnecessary-type-parameters -- JSON storage values are intentionally generic.
 function writeJson<T>(key: string, value: T): void {
   try {
     window.localStorage.setItem(key, JSON.stringify(value));
@@ -124,18 +126,15 @@ function writeJson<T>(key: string, value: T): void {
 export const storage = {
   getFavoriteLocations: (): LocationPoint[] =>
     readJson<LocationPoint[]>(STORAGE_KEYS.FAVORITE_LOCATIONS, []),
-  saveFavoriteLocations: (items: LocationPoint[]): void =>
-    writeJson(STORAGE_KEYS.FAVORITE_LOCATIONS, items),
+  saveFavoriteLocations: (items: LocationPoint[]): void => { writeJson(STORAGE_KEYS.FAVORITE_LOCATIONS, items); },
 
   getFavoriteRoutes: (): FavoriteRoute[] =>
     readJson<FavoriteRoute[]>(STORAGE_KEYS.FAVORITE_ROUTES, []),
-  saveFavoriteRoutes: (items: FavoriteRoute[]): void =>
-    writeJson(STORAGE_KEYS.FAVORITE_ROUTES, items),
+  saveFavoriteRoutes: (items: FavoriteRoute[]): void => { writeJson(STORAGE_KEYS.FAVORITE_ROUTES, items); },
 
   getSearchHistory: (): LocationPoint[] =>
     readJson<LocationPoint[]>(STORAGE_KEYS.SEARCH_HISTORY, []),
-  saveSearchHistory: (items: LocationPoint[]): void =>
-    writeJson(STORAGE_KEYS.SEARCH_HISTORY, items),
+  saveSearchHistory: (items: LocationPoint[]): void => { writeJson(STORAGE_KEYS.SEARCH_HISTORY, items); },
 
   getCityNotes: (): Record<string, string> =>
     readJson<Record<string, string>>(STORAGE_KEYS.CITY_NOTES, {}),
@@ -144,7 +143,11 @@ export const storage = {
     if (note.trim()) {
       all[locationId] = note;
     } else {
-      delete all[locationId];
+      const remaining = Object.fromEntries(
+        Object.entries(all).filter(([key]) => key !== locationId),
+      ) as Record<string, string>;
+      writeJson(STORAGE_KEYS.CITY_NOTES, remaining);
+      return;
     }
     writeJson(STORAGE_KEYS.CITY_NOTES, all);
   },
@@ -153,6 +156,5 @@ export const storage = {
     ...DEFAULT_SETTINGS,
     ...readJson<Partial<AppSettings>>(STORAGE_KEYS.SETTINGS, {}),
   }),
-  saveSettings: (settings: AppSettings): void =>
-    writeJson(STORAGE_KEYS.SETTINGS, settings),
+  saveSettings: (settings: AppSettings): void => { writeJson(STORAGE_KEYS.SETTINGS, settings); },
 };

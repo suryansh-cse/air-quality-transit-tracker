@@ -1,28 +1,22 @@
 import type { LocationPoint, WeatherData } from '../types';
+import { z } from 'zod';
 import { readCache, writeCache } from '../utils/storage';
-import { fetchJson } from './client';
+import { fetchJson, parseApiResponse } from './client';
 
 const WEATHER_TTL_MS = 10 * 60 * 1000;
 
-interface OpenMeteoWeatherResponse {
-  current?: {
-    time: string;
-    temperature_2m?: number | null;
-    apparent_temperature?: number | null;
-    relative_humidity_2m?: number | null;
-    wind_speed_10m?: number | null;
-    weather_code?: number | null;
-  };
-  daily?: {
-    time: string[];
-    temperature_2m_max?: Array<number | null>;
-    temperature_2m_min?: Array<number | null>;
-    weather_code?: Array<number | null>;
-    uv_index_max?: Array<number | null>;
-    sunrise?: string[];
-    sunset?: string[];
-  };
-}
+const nullableNumber = z.number().nullable().optional();
+const weatherSchema = z.object({
+  current: z.object({
+    time: z.string(), temperature_2m: nullableNumber, apparent_temperature: nullableNumber,
+    relative_humidity_2m: nullableNumber, wind_speed_10m: nullableNumber, weather_code: nullableNumber,
+  }),
+  daily: z.object({
+    time: z.array(z.string()), temperature_2m_max: z.array(nullableNumber).optional(),
+    temperature_2m_min: z.array(nullableNumber).optional(), weather_code: z.array(nullableNumber).optional(),
+    uv_index_max: z.array(nullableNumber).optional(), sunrise: z.array(z.string()).optional(), sunset: z.array(z.string()).optional(),
+  }),
+});
 
 export function describeWmoCode(code: number | null): string {
   if (code === null) return 'Unavailable';
@@ -60,32 +54,32 @@ export async function fetchWeather(
   });
 
   const url = `https://api.open-meteo.com/v1/forecast?${params.toString()}`;
-  const raw = await fetchJson<OpenMeteoWeatherResponse>(url);
-  const code = raw.current?.weather_code ?? null;
+  const raw = parseApiResponse(await fetchJson<unknown>(url), weatherSchema, 'Received invalid weather data from the server.');
+  const code = raw.current.weather_code ?? null;
 
-  const daily = (raw.daily?.time ?? []).slice(0, 5).map((date, idx) => {
-    const dayCode = raw.daily?.weather_code?.[idx] ?? null;
+  const daily = raw.daily.time.slice(0, 5).map((date, idx) => {
+    const dayCode = raw.daily.weather_code?.[idx] ?? null;
     return {
       date,
-      tempMaxC: raw.daily?.temperature_2m_max?.[idx] ?? null,
-      tempMinC: raw.daily?.temperature_2m_min?.[idx] ?? null,
+      tempMaxC: raw.daily.temperature_2m_max?.[idx] ?? null,
+      tempMinC: raw.daily.temperature_2m_min?.[idx] ?? null,
       conditionLabel: describeWmoCode(dayCode),
     };
   });
 
   const result: WeatherData = {
     locationId: location.id,
-    temperatureC: raw.current?.temperature_2m ?? null,
-    feelsLikeC: raw.current?.apparent_temperature ?? null,
-    humidityPct: raw.current?.relative_humidity_2m ?? null,
-    windSpeedKmh: raw.current?.wind_speed_10m ?? null,
+    temperatureC: raw.current.temperature_2m ?? null,
+    feelsLikeC: raw.current.apparent_temperature ?? null,
+    humidityPct: raw.current.relative_humidity_2m ?? null,
+    windSpeedKmh: raw.current.wind_speed_10m ?? null,
     weatherCode: code,
     conditionLabel: describeWmoCode(code),
-    uvIndexMax: raw.daily?.uv_index_max?.[0] ?? null,
-    sunrise: raw.daily?.sunrise?.[0] ?? null,
-    sunset: raw.daily?.sunset?.[0] ?? null,
+    uvIndexMax: raw.daily.uv_index_max?.[0] ?? null,
+    sunrise: raw.daily.sunrise?.[0] ?? null,
+    sunset: raw.daily.sunset?.[0] ?? null,
     daily,
-    fetchedAt: raw.current?.time ?? new Date().toISOString(),
+    fetchedAt: raw.current.time,
     fromCache: false,
   };
 

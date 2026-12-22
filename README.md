@@ -27,3 +27,7 @@ npm run preview
 - **Transit (Live GTFS-RT)**: [Transitland v2 REST API](https://www.transit.land/documentation/rest-api/departures) (configure key in Settings)
 - **Transit (Keyless Stop Discovery Fallback)**: [Overpass API (OpenStreetMap)](https://wiki.openstreetmap.org/wiki/Overpass_API)
 - **Map**: [Leaflet](https://leafletjs.com/) + OpenStreetMap tiles
+
+## AirPulse Helper
+
+The chat helper uses the Gemini API through a serverless function and receives the current dashboard location, AQI, weather, and nearby transit context. Configure `GEMINI_API_KEY` as a server-side environment variable in Netlify or Vercel; never use a `VITE_` prefix for the key. `GEMINI_MODEL` is optional and defaults to `gemini-3.8-flash`. Netlify routes `/api/assistant` to its function; Vercel serves the same path from `api/assistant.ts`.

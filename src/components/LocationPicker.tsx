@@ -35,7 +35,7 @@ export function LocationPicker() {
     try {
       await navigator.clipboard.writeText(shareUrl);
       setCopied(true);
-      window.setTimeout(() => setCopied(false), 2000);
+      window.setTimeout(() => { setCopied(false); }, 2000);
     } catch {
       setError(`Copy link: ${shareUrl}`);
     }
@@ -82,7 +82,7 @@ export function LocationPicker() {
             selectLocation(point);
             setResults([]);
           })
-          .finally(() => setLocating(false));
+          .finally(() => { setLocating(false); });
       },
       (geoErr) => {
         setLocating(false);
@@ -130,7 +130,7 @@ export function LocationPicker() {
 
           <button
             type="button"
-            onClick={() => toggleFavoriteLocation(state.activeLocation)}
+            onClick={() => { toggleFavoriteLocation(state.activeLocation); }}
             aria-pressed={isFavorite}
             className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-sm font-medium transition active:scale-95 ${
               isFavorite
@@ -157,7 +157,7 @@ export function LocationPicker() {
             id="location-search-input"
             type="search"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => { setQuery(e.target.value); }}
             placeholder="Search any city or neighborhood..."
             className="w-full rounded-xl border border-slate-200 bg-slate-50/70 py-2.5 pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 focus:bg-white dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
           />
@@ -190,7 +190,7 @@ export function LocationPicker() {
             <button
               key={city.id}
               type="button"
-              onClick={() => selectLocation(city)}
+              onClick={() => { selectLocation(city); }}
               className={`rounded-full px-2.5 py-0.5 text-xs font-medium transition active:scale-95 ${
                 isActive
                   ? 'bg-sky-600 text-white'

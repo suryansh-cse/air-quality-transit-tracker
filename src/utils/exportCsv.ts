@@ -1,7 +1,8 @@
 import type { AirQualityData, LocationPoint, TransitFeedResult, WeatherData } from '../types';
 
 function csvCell(value: string | number | null | undefined): string {
-  const str = value === null || value === undefined ? '' : String(value);
+  let str = value === null || value === undefined ? '' : String(value);
+  if (typeof value === 'string' && /^[=+\-@\t\r]/.test(str)) str = `'${str}`;
   return `"${str.replace(/"/g, '""')}"`;
 }
 
@@ -20,14 +21,14 @@ export function downloadSiteReportCsv(params: {
   if (weather) {
     rows.push(
       ['Weather', 'Condition', weather.conditionLabel, `Updated ${weather.fetchedAt}`],
-      ['Weather', 'Temperature (°C)', weather.temperatureC !== null ? String(weather.temperatureC) : '', `Feels like ${weather.feelsLikeC ?? 'N/A'} °C`],
-      ['Weather', 'Humidity (%)', weather.humidityPct !== null ? String(weather.humidityPct) : '', `Wind ${weather.windSpeedKmh ?? 'N/A'} km/h`],
+      ['Weather', 'Temperature (°C)', weather.temperatureC !== null ? String(weather.temperatureC) : '', `Feels like ${String(weather.feelsLikeC ?? 'N/A')} °C`],
+      ['Weather', 'Humidity (%)', weather.humidityPct !== null ? String(weather.humidityPct) : '', `Wind ${String(weather.windSpeedKmh ?? 'N/A')} km/h`],
     );
   }
 
   if (airQuality) {
     rows.push(
-      ['Air Quality', 'US AQI', airQuality.usAqi !== null ? String(airQuality.usAqi) : '', `EU AQI: ${airQuality.euAqi ?? 'N/A'}`],
+      ['Air Quality', 'US AQI', airQuality.usAqi !== null ? String(airQuality.usAqi) : '', `EU AQI: ${String(airQuality.euAqi ?? 'N/A')}`],
       ['Air Quality', 'PM2.5 (µg/m³)', airQuality.pollutants.pm25 !== null ? String(airQuality.pollutants.pm25) : '', airQuality.provider],
       ['Air Quality', 'PM10 (µg/m³)', airQuality.pollutants.pm10 !== null ? String(airQuality.pollutants.pm10) : '', ''],
       ['Air Quality', 'CO (µg/m³)', airQuality.pollutants.co !== null ? String(airQuality.pollutants.co) : '', ''],
@@ -37,14 +38,14 @@ export function downloadSiteReportCsv(params: {
   }
 
   for (const stop of transit?.stops ?? []) {
-    const firstDep = stop.departures[0];
+    const firstDep = stop.source === 'estimated' ? undefined : stop.departures[0];
     rows.push([
       'Transit Stop',
       stop.name,
       `${String(stop.distanceMeters)} m`,
       firstDep
         ? `${firstDep.routeShortName} (${firstDep.headsign}) • ${firstDep.etaMinutes >= 0 ? `${String(firstDep.etaMinutes)} min` : firstDep.scheduledTime}`
-        : stop.modes.join(', '),
+        : `${stop.modes.join(', ')}${stop.source === 'estimated' ? ' (estimated)' : ''}`,
     ]);
   }
 
@@ -52,11 +53,14 @@ export function downloadSiteReportCsv(params: {
   const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
-  const safeName = location.name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+  const safeName = location.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'location';
   link.href = url;
   link.download = `${safeName}-airpulse-report.csv`;
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
-  URL.revokeObjectURL(url);
+  try {
+    document.body.appendChild(link);
+    link.click();
+  } finally {
+    link.remove();
+    URL.revokeObjectURL(url);
+  }
 }

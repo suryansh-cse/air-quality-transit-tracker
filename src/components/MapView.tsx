@@ -4,6 +4,16 @@ import { LocateFixed, MapPin } from 'lucide-react';
 import { useAppContext } from '../context/AppContext';
 import { formatDistance } from '../utils/format';
 
+function popup(lines: Array<[string, string]>): HTMLElement {
+  const el = document.createElement('div');
+  for (const [title, detail] of lines) {
+    const strong = document.createElement('strong');
+    strong.textContent = title;
+    el.append(strong, document.createElement('br'), document.createTextNode(detail));
+  }
+  return el;
+}
+
 function aqiZoneColor(usAqi: number | null): string {
   if (usAqi === null) return '#0ea5e9';
   if (usAqi <= 50) return '#10b981';
@@ -71,9 +81,7 @@ export function MapView() {
       fillOpacity: 0.9,
       weight: 2,
     })
-      .bindPopup(
-        `<strong>${name}</strong><br/>US AQI: ${state.airQuality?.usAqi !== null && state.airQuality?.usAqi !== undefined ? String(Math.round(state.airQuality.usAqi)) : 'N/A'}`,
-      )
+      .bindPopup(popup([[name, `US AQI: ${state.airQuality?.usAqi !== null && state.airQuality?.usAqi !== undefined ? String(Math.round(state.airQuality.usAqi)) : 'N/A'}`]]))
       .addTo(group);
 
     for (const stop of state.transit?.stops ?? []) {
@@ -85,10 +93,8 @@ export function MapView() {
         fillOpacity: 0.95,
         weight: isSelected ? 3 : 1.5,
       })
-        .bindPopup(
-          `<strong>${stop.name}</strong><br/>${formatDistance(stop.distanceMeters, state.settings.distanceUnit)} away`,
-        )
-        .on('click', () => selectStop(stop.id))
+        .bindPopup(popup([[stop.name, `${formatDistance(stop.distanceMeters, state.settings.distanceUnit)} away`]]))
+        .on('click', () => { selectStop(stop.id); })
         .addTo(group);
 
       if (isSelected) {

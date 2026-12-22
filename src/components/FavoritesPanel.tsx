@@ -24,7 +24,7 @@ export function FavoritesPanel() {
   function handleSaveNote() {
     storage.saveCityNote(state.activeLocation.id, note);
     setNoteSaved(true);
-    window.setTimeout(() => setNoteSaved(false), 1800);
+    window.setTimeout(() => { setNoteSaved(false); }, 1800);
   }
 
   return (
@@ -53,7 +53,7 @@ export function FavoritesPanel() {
               >
                 <button
                   type="button"
-                  onClick={() => selectLocation(loc)}
+                  onClick={() => { selectLocation(loc); }}
                   className="flex-1 text-left font-medium text-slate-800 hover:text-sky-700 dark:text-slate-200 dark:hover:text-sky-400"
                 >
                   {loc.name}
@@ -61,7 +61,7 @@ export function FavoritesPanel() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => toggleFavoriteLocation(loc)}
+                  onClick={() => { toggleFavoriteLocation(loc); }}
                   aria-label={`Remove ${loc.name} from saved locations`}
                   className="rounded p-1 text-slate-400 hover:bg-slate-100 hover:text-rose-600 dark:hover:bg-slate-700"
                 >
@@ -92,7 +92,7 @@ export function FavoritesPanel() {
                 </div>
                 <button
                   type="button"
-                  onClick={() => toggleFavoriteRoute(route)}
+                  onClick={() => { toggleFavoriteRoute(route); }}
                   aria-label={`Remove route ${route.routeShortName} from favorites`}
                   className="rounded p-1 text-slate-400 hover:bg-slate-200 hover:text-rose-600 dark:hover:bg-slate-700"
                 >
@@ -117,7 +117,7 @@ export function FavoritesPanel() {
         <textarea
           rows={2}
           value={note}
-          onChange={(e) => setNote(e.target.value)}
+          onChange={(e) => { setNote(e.target.value); }}
           placeholder="Add a personal commute note for this city..."
           className="mt-2 w-full rounded-xl border border-slate-200 bg-slate-50 p-2 text-xs text-slate-800 placeholder:text-slate-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
         />
@@ -155,7 +155,7 @@ export function FavoritesPanel() {
               <li key={item.id}>
                 <button
                   type="button"
-                  onClick={() => selectLocation(item)}
+                  onClick={() => { selectLocation(item); }}
                   className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-700 hover:bg-sky-50 hover:text-sky-800 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
                 >
                   {item.name}
