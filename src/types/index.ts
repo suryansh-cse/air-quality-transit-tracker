@@ -94,13 +94,13 @@ export interface TransitStop {
   distanceMeters: number;
   modes: TransitMode[];
   departures: TransitDeparture[];
-  source: 'transitland' | 'overpass';
+  source: 'transitland' | 'overpass' | 'estimated';
 }
 
 export interface TransitFeedResult {
   stops: TransitStop[];
   fetchedAt: string;
-  provider: 'transitland' | 'overpass';
+  provider: 'transitland' | 'overpass' | 'estimated';
   fromCache?: boolean;
 }
 
@@ -122,7 +122,6 @@ export interface AppSettings {
   transitRadiusMeters: number;
   transitlandApiKey: string;
   openaqApiKey: string;
-  enableOfflineSw: boolean;
   darkMode: boolean;
 }
 
