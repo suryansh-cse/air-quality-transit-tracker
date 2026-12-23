@@ -1,22 +1,45 @@
-import { handleAssistantPayload } from '../../server/assistant';
 
-interface NetlifyEvent {
+import { handleAssistantPayload } from "../../server/assistant";
+
+export async function handler(event: {
   httpMethod: string;
   body: string | null;
-}
-
-export async function handler(event: NetlifyEvent) {
-  if (event.httpMethod !== 'POST') {
-    return { statusCode: 405, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ error: 'Use POST for assistant messages.' }) };
+}) {
+  if (event.httpMethod !== "POST") {
+    return {
+      statusCode: 405,
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        error: "Use POST for assistant messages.",
+      }),
+    };
   }
 
-  let payload: unknown;
+  let payload;
+
   try {
-    payload = event.body ? JSON.parse(event.body) as unknown : null;
+    payload = event.body ? JSON.parse(event.body) : null;
   } catch {
-    return { statusCode: 400, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ error: 'The message could not be read.' }) };
+    return {
+      statusCode: 400,
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        error: "The message could not be read.",
+      }),
+    };
   }
 
   const result = await handleAssistantPayload(payload);
-  return { statusCode: result.statusCode, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(result.body) };
+
+  return {
+    statusCode: result.statusCode,
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(result.body),
+  };
 }
