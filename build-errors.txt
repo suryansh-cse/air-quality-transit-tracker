@@ -1,0 +1,871 @@
+
+> air-quality-transit-tracker@1.0.0 build
+> tsc -b && vite build
+
+error TS2468: Cannot find global value 'Promise'.
+api/assistant.ts(2,40): error TS5097: An import path can only end with a '.ts' extension when 'allowImportingTsExtensions' is enabled.
+node_modules/@types/babel__template/index.d.ts(11,28): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/@types/babel__traverse/index.d.ts(63,15): error TS2583: Cannot find name 'WeakMap'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/@types/babel__traverse/index.d.ts(63,31): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/@types/babel__traverse/index.d.ts(64,16): error TS2583: Cannot find name 'WeakMap'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/@types/babel__traverse/index.d.ts(90,13): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/@types/prop-types/index.d.ts(16,38): error TS2304: Cannot find name 'Iterable'.
+node_modules/@types/react/index.d.ts(448,26): error TS2304: Cannot find name 'Iterable'.
+node_modules/@types/react/index.d.ts(486,10): error TS2456: Type alias 'ReactNode' circularly references itself.
+node_modules/@types/react/index.d.ts(490,11): error TS2304: Cannot find name 'Iterable'.
+node_modules/postcss/lib/lazy-result.d.ts(52,38): error TS2339: Property 'finally' does not exist on type 'Promise<Result_<RootNode>>'.
+node_modules/postcss/lib/lazy-result.d.ts(142,8): error TS2585: 'Symbol' only refers to a type, but is being used as a value here. Do you need to change your target library? Try changing the 'lib' compiler option to es2015 or later.
+node_modules/postcss/lib/no-work-result.d.ts(26,34): error TS2339: Property 'finally' does not exist on type 'Promise<Result_<Root_>>'.
+node_modules/postcss/lib/no-work-result.d.ts(35,8): error TS2585: 'Symbol' only refers to a type, but is being used as a value here. Do you need to change your target library? Try changing the 'lib' compiler option to es2015 or later.
+node_modules/react-router-dom/dist/index.d.ts(1,69): error TS2307: Cannot find module 'react-router/dom' or its corresponding type declarations.
+  There are types at 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/react-router/dist/development/dom-export.d.mts', but this result could not be resolved under your current 'moduleResolution' setting. Consider updating to 'node16', 'nodenext', or 'bundler'.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(413,5): error TS18028: Private identifiers are only available when targeting ECMAScript 2015 and higher.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(418,24): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1355,6): error TS2456: Type alias 'Serializable' circularly references itself.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1357,44): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1357,78): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,214): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,238): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,282): error TS2304: Cannot find name 'ReadonlyMap'.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,314): error TS2304: Cannot find name 'ReadonlyMap'.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,366): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,381): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,411): error TS2304: Cannot find name 'ReadonlySet'.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,434): error TS2304: Cannot find name 'ReadonlySet'.
+node_modules/react-router/dist/development/index-react-server-client-DxC4rwQS.d.ts(92,81): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/index-react-server-client-DxC4rwQS.d.ts(93,284): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/index-react-server-client-DxC4rwQS.d.ts(167,30): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/index.d.ts(8,8): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/react-router/dist/development/index.d.ts(1448,63): error TS2304: Cannot find name 'Iterable'.
+node_modules/react-router/dist/development/instrumentation-z0GQ7yJ2.d.ts(228,32): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/instrumentation-z0GQ7yJ2.d.ts(290,15): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/instrumentation-z0GQ7yJ2.d.ts(294,15): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/rollup/dist/rollup.d.ts(260,22): error TS2304: Cannot find name 'IterableIterator'.
+node_modules/rollup/dist/rollup.d.ts(671,22): error TS2304: Cannot find name 'IterableIterator'.
+node_modules/rollup/dist/rollup.d.ts(1020,2): error TS1169: A computed property name in an interface must refer to an expression whose type is a literal type or a 'unique symbol' type.
+node_modules/rollup/dist/rollup.d.ts(1020,3): error TS2585: 'Symbol' only refers to a type, but is being used as a value here. Do you need to change your target library? Try changing the 'lib' compiler option to es2015 or later.
+node_modules/vite/dist/node/chunks/moduleRunnerTransport.d.ts(1,28): error TS2307: Cannot find module '#types/hmrPayload' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(1,23): error TS2688: Cannot find type definition file for 'node'.
+node_modules/vite/dist/node/index.d.ts(3,223): error TS2307: Cannot find module '#types/hmrPayload' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(4,139): error TS2307: Cannot find module '#types/customEvent' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(7,41): error TS2307: Cannot find module 'rollup/parseAst' or its corresponding type declarations.
+  There are types at 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/rollup/dist/parseAst.d.ts', but this result could not be resolved under your current 'moduleResolution' setting. Consider updating to 'node16', 'nodenext', or 'bundler'.
+node_modules/vite/dist/node/index.d.ts(8,23): error TS2307: Cannot find module 'node:http' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(9,94): error TS2307: Cannot find module 'node:http' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(10,35): error TS2307: Cannot find module 'node:http2' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(11,21): error TS2307: Cannot find module 'node:fs' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(12,30): error TS2307: Cannot find module 'node:events' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(13,76): error TS2307: Cannot find module 'node:https' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(14,22): error TS2307: Cannot find module 'node:net' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(15,47): error TS2307: Cannot find module 'node:stream' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(18,38): error TS2307: Cannot find module 'node:tls' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(19,32): error TS2307: Cannot find module 'node:url' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(20,29): error TS2307: Cannot find module 'node:zlib' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(21,45): error TS2307: Cannot find module '#types/internal/terserOptions' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(23,109): error TS2307: Cannot find module '#types/internal/cssPreprocessorOptions' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(24,101): error TS2307: Cannot find module '#types/internal/lightningcssOptions' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(25,97): error TS2307: Cannot find module '#types/importGlob' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(26,56): error TS2307: Cannot find module '#types/metadata' or its corresponding type declarations.
+node_modules/vite/dist/node/index.d.ts(264,35): error TS2503: Cannot find namespace 'NodeJS'.
+node_modules/vite/dist/node/index.d.ts(329,9): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(429,105): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(430,122): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(975,14): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(976,20): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(977,20): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(978,23): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(979,21): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(979,33): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(994,19): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(995,18): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(996,20): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(997,21): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(997,33): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1001,35): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1004,55): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1014,65): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1014,120): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1014,132): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1014,170): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1014,224): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1014,291): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1014,313): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1030,84): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1031,62): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1043,20): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1044,32): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1045,29): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1046,26): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1047,26): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1048,29): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1049,27): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1049,39): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1064,19): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1065,18): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1066,20): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1067,21): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1067,33): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1075,35): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1078,44): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1241,40): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1276,72): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1281,64): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1284,74): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1289,66): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1292,73): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1297,65): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1300,64): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1305,56): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1308,67): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1313,59): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1323,18): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1323,41): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1328,24): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1328,47): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1333,39): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1333,48): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1359,25): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1390,20): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1390,29): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1428,35): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1447,14): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1451,79): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(1520,12): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1890,21): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(1973,61): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/index.d.ts(2261,15): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(2279,12): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(2327,12): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(2975,10): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/index.d.ts(3640,89): error TS2580: Cannot find name 'Buffer'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+node_modules/vite/dist/node/module-runner.d.ts(2,49): error TS2307: Cannot find module '#types/hot' or its corresponding type declarations.
+node_modules/vite/dist/node/module-runner.d.ts(3,36): error TS2307: Cannot find module '#types/hmrPayload' or its corresponding type declarations.
+node_modules/vite/dist/node/module-runner.d.ts(4,41): error TS2307: Cannot find module '#types/customEvent' or its corresponding type declarations.
+node_modules/vite/dist/node/module-runner.d.ts(33,27): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/module-runner.d.ts(50,18): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/module-runner.d.ts(51,15): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/module-runner.d.ts(52,13): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/module-runner.d.ts(53,12): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/module-runner.d.ts(55,22): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/module-runner.d.ts(243,14): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/module-runner.d.ts(244,12): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/module-runner.d.ts(254,27): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/module-runner.d.ts(255,30): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/module-runner.d.ts(255,42): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/module-runner.d.ts(256,30): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/dist/node/module-runner.d.ts(271,35): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/vite/types/hot.d.ts(4,3): error TS1170: A computed property name in a type literal must refer to an expression whose type is a literal type or a 'unique symbol' type.
+node_modules/vite/types/hot.d.ts(4,4): error TS2585: 'Symbol' only refers to a type, but is being used as a value here. Do you need to change your target library? Try changing the 'lib' compiler option to es2015 or later.
+node_modules/zod/v4/classic/schemas.d.cts(623,13): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/checks.d.cts(266,5): error TS1169: A computed property name in an interface must refer to an expression whose type is a literal type or a 'unique symbol' type.
+node_modules/zod/v4/core/checks.d.cts(266,6): error TS2585: 'Symbol' only refers to a type, but is being used as a value here. Do you need to change your target library? Try changing the 'lib' compiler option to es2015 or later.
+node_modules/zod/v4/core/checks.d.cts(266,26): error TS2583: Cannot find name 'Iterator'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/json-schema-generator.d.cts(52,17): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/json-schema-processors.d.cts(13,16): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/registries.d.cts(16,11): error TS2583: Cannot find name 'WeakMap'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/registries.d.cts(17,13): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/schemas.d.cts(61,13): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/schemas.d.cts(133,19): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/schemas.d.cts(738,21): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/schemas.d.cts(857,129): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/schemas.d.cts(857,172): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/schemas.d.cts(871,92): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/schemas.d.cts(871,113): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/schemas.d.cts(907,13): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/to-json-schema.d.cts(97,11): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/util.d.cts(67,14): error TS1170: A computed property name in a type literal must refer to an expression whose type is a literal type or a 'unique symbol' type.
+node_modules/zod/v4/core/util.d.cts(67,15): error TS2585: 'Symbol' only refers to a type, but is being used as a value here. Do you need to change your target library? Try changing the 'lib' compiler option to es2015 or later.
+node_modules/zod/v4/core/util.d.cts(68,20): error TS2304: Cannot find name 'Generator'.
+node_modules/zod/v4/core/util.d.cts(69,41): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/util.d.cts(69,65): error TS2304: Cannot find name 'ReadonlyMap'.
+node_modules/zod/v4/core/util.d.cts(69,95): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/util.d.cts(69,110): error TS2304: Cannot find name 'ReadonlySet'.
+node_modules/zod/v4/core/util.d.cts(136,41): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/util.d.cts(137,28): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/util.d.cts(185,40): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/core/util.d.cts(186,38): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/zod/v4/locales/index.d.cts(1,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ar"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(2,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/az"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(3,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/be"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(4,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/bg"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(5,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/bn"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(6,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ca"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(7,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ckb"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(8,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/cs"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(9,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/da"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(10,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/de"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(11,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/el"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(12,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/en"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(13,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/eo"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(14,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/es"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(15,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/fa"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(16,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/fi"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(17,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/fr"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(18,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/fr-CA"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(19,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/gu"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(20,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/he"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(21,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/hi"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(22,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/hr"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(23,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/hu"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(24,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/hy"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(25,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/id"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(26,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/is"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(27,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/it"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(28,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ja"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(29,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ka"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(30,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/kh"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(31,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/km"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(32,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/kn"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(33,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ko"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(34,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/lt"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(35,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/mk"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(36,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ms"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(37,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ne"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(38,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/nl"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(39,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/nn"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(40,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/no"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(41,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ota"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(42,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ps"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(43,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/pl"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(44,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/pt"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(45,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/pt-BR"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(46,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ro"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(47,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ru"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(48,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/sk"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(49,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/sl"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(50,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/sv"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(51,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ta"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(52,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/tg"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(53,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/th"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(54,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/tk"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(55,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/tr"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(56,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ua"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(57,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/uk"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(58,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/ur"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(59,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/uz"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(60,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/vi"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(61,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/zh-CN"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(62,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/zh-TW"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/zod/v4/locales/index.d.cts(63,21): error TS1259: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/zod/v4/locales/yo"' can only be default-imported using the 'esModuleInterop' flag
+server/assistant.ts(36,65): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/api/airQuality.ts(34,4): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/api/airQuality.ts(126,4): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/api/airQuality.ts(152,29): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/api/client.ts(25,4): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/api/geocoding.ts(11,55): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/api/geocoding.ts(47,4): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/api/transit.ts(66,4): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/api/transit.ts(112,4): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/api/transit.ts(126,38): error TS2585: 'Promise' only refers to a type, but is being used as a value here. Do you need to change your target library? Try changing the 'lib' compiler option to es2015 or later.
+src/api/transit.ts(162,27): error TS2550: Property 'from' does not exist on type 'ArrayConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/api/transit.ts(163,13): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/api/transit.ts(192,4): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/api/transit.ts(227,25): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/api/transit.ts(392,14): error TS2550: Property 'isNaN' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/api/weather.ts(37,4): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/App.tsx(4,44): error TS6142: Module './context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/App.tsx(5,27): error TS6142: Module './pages/Dashboard' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/pages/Dashboard.tsx', but '--jsx' is not set.
+src/App.tsx(6,26): error TS6142: Module './pages/Settings' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/pages/Settings.tsx', but '--jsx' is not set.
+src/App.tsx(7,35): error TS6142: Module './components/AirPulseAssistant' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/AirPulseAssistant.tsx', but '--jsx' is not set.
+src/App.tsx(36,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(37,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(44,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(46,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(47,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(48,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(49,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(50,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(52,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(53,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(54,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(57,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(58,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(62,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(63,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(69,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(70,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(83,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(93,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(97,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(104,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(104,74): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(110,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(111,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(112,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(112,36): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(113,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(113,44): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(117,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(119,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(120,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(121,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(122,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(124,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(129,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(136,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(142,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(143,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(144,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(147,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(153,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(156,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(157,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(158,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(160,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(161,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(163,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(164,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(166,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(167,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(179,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(180,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(181,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(3,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/AirPulseAssistant.tsx(60,18): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/AirPulseAssistant.tsx(72,24): error TS1343: The 'import.meta' meta-property is only allowed when the '--module' option is 'es2020', 'es2022', 'esnext', 'system', 'node16', or 'nodenext'.
+src/components/AirPulseAssistant.tsx(103,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(105,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(111,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(112,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(113,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(113,97): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(114,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(115,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(116,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(119,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(120,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(124,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(126,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(127,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(132,22): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(132,100): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(133,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(137,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(139,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(146,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(147,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(148,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(158,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(159,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(162,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(165,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(172,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(172,64): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirPulseAssistant.tsx(173,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(3,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/AirQualityPanel.tsx(78,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(83,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(84,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(85,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(86,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(90,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(91,50): error TS2550: Property 'padStart' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2017' or later.
+src/components/AirQualityPanel.tsx(96,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(97,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(103,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(107,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(119,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(123,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(130,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(137,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(143,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(144,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(145,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(147,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(152,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(153,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(154,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(155,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(156,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(159,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(160,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(163,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(167,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(171,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(172,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(173,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(174,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(180,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(181,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(182,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(187,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(188,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(189,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(190,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(191,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(197,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(201,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(212,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(213,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(214,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(216,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(220,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(228,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(229,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(230,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityPanel.tsx(231,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(2,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/AirQualityTrend.tsx(27,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(31,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(32,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(33,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(34,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(39,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(45,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(56,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(61,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(70,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(71,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(72,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(73,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(77,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(78,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(79,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(82,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/AirQualityTrend.tsx(84,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(4,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/CityCompare.tsx(16,25): error TS2550: Property 'from' does not exist on type 'ArrayConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/CityCompare.tsx(17,9): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/CityCompare.tsx(54,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(58,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(59,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(60,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(65,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(66,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(68,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(74,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(79,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(81,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(87,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(93,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(94,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(95,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(96,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(97,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(99,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(100,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(103,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(104,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(105,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(106,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(108,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(109,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(114,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(115,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(116,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(117,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(118,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(119,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(120,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(123,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(125,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(126,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(127,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CityCompare.tsx(130,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(3,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/CommuteAdvisory.tsx(44,12): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/CommuteAdvisory.tsx(49,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(57,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(59,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(61,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(63,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(64,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(67,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(69,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(76,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(78,38): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/CommuteAdvisory.tsx(80,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(81,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(92,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(94,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/CommuteAdvisory.tsx(96,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(3,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/ExposureCalculator.tsx(32,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(36,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(37,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(38,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(42,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(46,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(47,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(48,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(59,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(72,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(73,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(74,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(75,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(77,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(89,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(93,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(109,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(110,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(111,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(114,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ExposureCalculator.tsx(116,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(3,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/FavoritesPanel.tsx(31,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(35,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(36,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(37,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(38,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(44,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(48,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(50,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(54,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(62,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(68,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(76,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(77,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(79,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(83,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(85,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(89,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(90,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(91,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(93,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(99,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(107,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(108,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(109,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(110,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(111,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(115,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(117,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(124,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(133,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(134,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(135,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(136,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(137,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(140,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(151,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(153,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(155,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FavoritesPanel.tsx(156,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/HealthGroupAdvisories.tsx(3,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/HealthGroupAdvisories.tsx(44,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/HealthGroupAdvisories.tsx(48,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/HealthGroupAdvisories.tsx(49,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/HealthGroupAdvisories.tsx(50,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/HealthGroupAdvisories.tsx(55,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/HealthGroupAdvisories.tsx(59,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/HealthGroupAdvisories.tsx(71,39): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/HealthGroupAdvisories.tsx(72,38): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/HealthGroupAdvisories.tsx(73,39): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/HealthGroupAdvisories.tsx(74,42): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/HealthGroupAdvisories.tsx(81,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(4,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/LocationPicker.tsx(28,18): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/LocationPicker.tsx(44,18): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/LocationPicker.tsx(85,12): error TS2550: Property 'finally' does not exist on type 'Promise<void>'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2018' or later.
+src/components/LocationPicker.tsx(100,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(104,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(105,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(106,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(107,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(109,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(110,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(114,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(121,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(122,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(127,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(127,91): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(131,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(141,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(147,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(148,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(151,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(152,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(156,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(165,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(166,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(173,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(179,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(185,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(186,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(190,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(207,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(213,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(218,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(219,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(228,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/LocationPicker.tsx(232,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(2,8): error TS1192: Module '"C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/@types/leaflet/index"' has no default export.
+src/components/MapView.tsx(4,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/MapView.tsx(125,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(129,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(130,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(131,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(132,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(137,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(142,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(147,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(148,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(149,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(151,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(152,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(154,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(155,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/MapView.tsx(159,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/OutdoorComfortCard.tsx(2,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/OutdoorComfortCard.tsx(31,12): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/OutdoorComfortCard.tsx(31,37): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/OutdoorComfortCard.tsx(31,65): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/OutdoorComfortCard.tsx(48,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/OutdoorComfortCard.tsx(52,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/OutdoorComfortCard.tsx(53,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/OutdoorComfortCard.tsx(54,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/OutdoorComfortCard.tsx(55,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/OutdoorComfortCard.tsx(59,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/OutdoorComfortCard.tsx(61,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/OutdoorComfortCard.tsx(65,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/SeasonalContext.tsx(2,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/SeasonalContext.tsx(39,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/SeasonalContext.tsx(43,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/SeasonalContext.tsx(44,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/SeasonalContext.tsx(45,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/SeasonalContext.tsx(49,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/SeasonalContext.tsx(52,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(4,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/TransitPanel.tsx(59,60): error TS2550: Property 'includes' does not exist on type 'TransitMode[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/TransitPanel.tsx(63,31): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/TransitPanel.tsx(66,42): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/TransitPanel.tsx(67,36): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/TransitPanel.tsx(84,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(89,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(90,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(91,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(92,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(96,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(101,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(107,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(108,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(109,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(113,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(123,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(129,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(130,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(135,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(136,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(140,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(158,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(162,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(164,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(173,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(179,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(185,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(186,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(187,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(190,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(194,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(198,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(208,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(209,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(210,33): error TS2550: Property 'includes' does not exist on type 'TransitMode[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/TransitPanel.tsx(210,64): error TS2550: Property 'includes' does not exist on type 'TransitMode[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/TransitPanel.tsx(211,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(213,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(215,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(217,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(223,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(227,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(234,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(238,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(239,29): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(242,29): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(243,31): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(244,31): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(248,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(250,31): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(251,33): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(256,29): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(262,29): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/TransitPanel.tsx(284,31): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(15,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/components/WeatherPanel.tsx(19,9): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/WeatherPanel.tsx(19,35): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(20,9): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/WeatherPanel.tsx(20,37): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(21,9): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/WeatherPanel.tsx(21,31): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/WeatherPanel.tsx(21,59): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(22,9): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/WeatherPanel.tsx(22,34): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(23,9): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/WeatherPanel.tsx(23,30): error TS2550: Property 'includes' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/WeatherPanel.tsx(23,55): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(24,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(32,21): error TS2550: Property 'find' does not exist on type 'DailyWeatherPoint[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/WeatherPanel.tsx(33,21): error TS2550: Property 'find' does not exist on type 'DailyWeatherPoint[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/WeatherPanel.tsx(37,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(42,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(43,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(44,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(45,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(50,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(57,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(63,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(64,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(65,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(66,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(67,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(70,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(71,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(72,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(73,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(74,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(77,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(84,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(85,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(86,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(93,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(94,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(95,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(98,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(105,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(106,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(107,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(110,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(119,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(120,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(121,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(125,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(126,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(131,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(132,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(140,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(147,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(155,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(156,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(158,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(163,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(164,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(166,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(169,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/WeatherPanel.tsx(171,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/context/AppContext.tsx(79,14): error TS2550: Property 'isFinite' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/context/AppContext.tsx(80,14): error TS2550: Property 'isFinite' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/context/AppContext.tsx(206,5): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/context/AppContext.tsx(257,13): error TS2585: 'Promise' only refers to a type, but is being used as a value here. Do you need to change your target library? Try changing the 'lib' compiler option to es2015 or later.
+src/context/AppContext.tsx(290,5): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/context/AppContext.tsx(313,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/main.tsx(3,17): error TS6142: Module './App' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/App.tsx', but '--jsx' is not set.
+src/main.tsx(8,5): error TS2585: 'Promise' only refers to a type, but is being used as a value here. Do you need to change your target library? Try changing the 'lib' compiler option to es2015 or later.
+src/main.tsx(22,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/main.tsx(23,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/main.tsx(24,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/main.tsx(25,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/main.tsx(41,3): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/main.tsx(42,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/main.tsx(43,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(3,33): error TS6142: Module '../components/AirQualityPanel' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/AirQualityPanel.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(4,33): error TS6142: Module '../components/AirQualityTrend' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/AirQualityTrend.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(5,29): error TS6142: Module '../components/CityCompare' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/CityCompare.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(6,33): error TS6142: Module '../components/CommuteAdvisory' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/CommuteAdvisory.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(7,36): error TS6142: Module '../components/ExposureCalculator' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/ExposureCalculator.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(8,32): error TS6142: Module '../components/FavoritesPanel' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/FavoritesPanel.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(9,39): error TS6142: Module '../components/HealthGroupAdvisories' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/HealthGroupAdvisories.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(10,32): error TS6142: Module '../components/LocationPicker' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/LocationPicker.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(11,25): error TS6142: Module '../components/MapView' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/MapView.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(12,36): error TS6142: Module '../components/OutdoorComfortCard' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/OutdoorComfortCard.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(13,33): error TS6142: Module '../components/SeasonalContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/SeasonalContext.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(14,30): error TS6142: Module '../components/TransitPanel' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/TransitPanel.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(15,30): error TS6142: Module '../components/WeatherPanel' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/components/WeatherPanel.tsx', but '--jsx' is not set.
+src/pages/Dashboard.tsx(30,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(31,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(32,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(34,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(42,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(54,41): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(55,40): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(56,42): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(57,36): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(65,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(66,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(67,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(68,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(70,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(71,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(72,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(73,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(79,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(80,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(81,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(82,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(84,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(85,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(86,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(92,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(93,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(94,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(95,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(97,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(98,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(99,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(105,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(106,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(107,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(108,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(109,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(110,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(111,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(113,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(114,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(115,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(116,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(117,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(118,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(119,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(3,31): error TS6142: Module '../context/AppContext' was resolved to 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/src/context/AppContext.tsx', but '--jsx' is not set.
+src/pages/Settings.tsx(35,18): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/pages/Settings.tsx(55,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(59,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(62,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(66,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(67,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(68,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(69,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(72,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(78,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(79,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(83,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(84,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(87,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(93,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(94,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(99,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(100,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(101,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(104,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(115,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(116,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(119,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(130,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(131,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(134,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(147,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(148,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(149,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(150,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(152,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(157,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(162,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(163,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(166,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(176,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(177,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(180,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(190,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(191,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(197,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Settings.tsx(207,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/utils/aqi.ts(12,32): error TS2550: Property 'isNaN' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/utils/storage.ts(75,14): error TS2550: Property 'startsWith' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/utils/storage.ts(90,15): error TS2550: Property 'startsWith' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/utils/storage.ts(146,32): error TS2550: Property 'fromEntries' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2019' or later.
+src/utils/storage.ts(147,16): error TS2550: Property 'entries' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2017' or later.
+tsconfig.node.json(1,1): error TS5092: The root value of a 'tsconfig.json' file must be an object.
+tsconfig.node.json(4,3): error TS6258: 'version' should be set inside the 'compilerOptions' object of the config json file
+tsconfig.node.json(37,1): error TS1012: Unexpected token.
+tsconfig.node.json(37,2): error TS1005: '}' expected.
+vite.config.ts(3,25): error TS2307: Cannot find module '@tailwindcss/vite' or its corresponding type declarations.
+  There are types at 'C:/Users/Administrator/Downloads/BloodBridge/BloodBridge/air-quality-transit-tracker/node_modules/@tailwindcss/vite/dist/index.d.mts', but this result could not be resolved under your current 'moduleResolution' setting. Consider updating to 'node16', 'nodenext', or 'bundler'.
