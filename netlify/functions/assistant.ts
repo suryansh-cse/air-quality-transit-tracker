@@ -1,10 +1,12 @@
 
 import { handleAssistantPayload } from "../../server/assistant";
 
-export async function handler(event: {
+type NetlifyEvent = {
   httpMethod: string;
   body: string | null;
-}) {
+};
+
+export const handler = async (event: NetlifyEvent) => {
   if (event.httpMethod !== "POST") {
     return {
       statusCode: 405,
@@ -17,7 +19,7 @@ export async function handler(event: {
     };
   }
 
-  let payload;
+  let payload: unknown = null;
 
   try {
     payload = event.body ? JSON.parse(event.body) : null;
@@ -42,4 +44,4 @@ export async function handler(event: {
     },
     body: JSON.stringify(result.body),
   };
-}
+};
